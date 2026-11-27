@@ -1,7 +1,3 @@
-Ecco i due blocchi di codice pronti da copiare e incollare.
-
-### 1. Codice per `assets/banner.svg`
-
 ```svg
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300">
   <rect width="1280" height="300" fill="#050A0E" />
