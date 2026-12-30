@@ -1,77 +1,54 @@
-<p align="center">
-  <img src="./assets/banner.svg" alt="Alessio Ghelli - Data Science & Analytics · AI Agents" width="100%" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.png">
+  <img src="banner-light.png" alt="Alessio Ghelli, Junior Data Analyst. Scatter chart of 167 countries: infant mortality falls as access to electricity rises." width="100%">
+</picture>
 
-<p align="center">
-  <a href="https://alessioghelli.altervista.org/">
-    <img src="https://img.shields.io/badge/WEB_PORTFOLIO-F2EFE9?style=flat-square&logo=safari&logoColor=050A0E" alt="Web Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/alessioghelli/">
-    <img src="https://img.shields.io/badge/LINKEDIN-38BDF8?style=flat-square&logo=linkedin&logoColor=050A0E" alt="LinkedIn" />
-  </a>
-  <img src="https://img.shields.io/badge/FOCUS-DATA_%26_AI_AGENTS-38B2AC?style=flat-square&labelColor=081118" alt="Focus" />
-  <img src="https://img.shields.io/badge/STACK-PYTHON_%7C_SQL_%7C_ML-081118?style=flat-square&labelColor=081118&color=E08E45" alt="Stack" />
-</p>
+I'm a Junior Data Analyst with a background in communication. I use SQL and Python to work with data and turn it into findings that are easy to understand. I'm completing the Start2Impact Data Science & Analytics Master's.
 
----
+**Open to Junior Data Analyst roles** · Remote / EU / US / AU
 
-### `// SYSTEM OVERVIEW`
+[LinkedIn](https://www.linkedin.com/in/alessioghelli/) · [Email](mailto:alessioghellijob@gmail.com)
 
-Trasformo dataset grezzi, query complesse e workflow operativi in **analisi chiare, modelli predittivi e agenti AI** orientati alle decisioni concrete. Qui trovi i progetti principali con codice riproducibile, spiegazione del trade-off e risultati misurabili; per la panoramica visuale completa rimando al [sito portfolio](https://alessioghelli.altervista.org/).
+## Featured project
 
----
+### [Too little power, too many infant deaths](https://github.com/alessioghelli-lab/sustainable-development-project)
 
-### `// ACTIVE MODULES: SELECTED PROJECTS`
+Where do inequalities in electricity, health and education run deepest, and where should an intervention start? I joined two public datasets in PostgreSQL to compare countries.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>◆ MODULE 01 · NOME PROGETTO ANALYTICS</strong><br/>
-      <sub>TRACK: SQL · PYTHON · BUSINESS INTELLIGENCE</sub>
-      <p>Analisi end-to-end su dati reali (pulizia, cohort/funnel o KPI operativi) con insight pronti per il decision making.</p>
-      <code>Python</code> <code>SQL</code> <code>Pandas</code> <code>Plotly</code><br/><br/>
-      <a href="https://github.com/alessioghelli-lab/NOME-REPO-1"><strong>OPEN DOSSIER →</strong></a>
-    </td>
-    <td width="50%" valign="top">
-      <strong>◆ MODULE 02 · NOME PROGETTO ML / AI</strong><br/>
-      <sub>TRACK: MACHINE LEARNING · AI AGENTS</sub>
-      <p>Pipeline di modellazione o agente AI con validazione rigorosa, baseline di confronto e valutazione dell'errore.</p>
-      <code>Scikit-Learn</code> <code>LLM / Agents</code> <code>Git</code><br/><br/>
-      <a href="https://github.com/alessioghelli-lab/NOME-REPO-2"><strong>OPEN DOSSIER →</strong></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>◆ MODULE 03 · NOME PROGETTO DATA PIPELINE</strong><br/>
-      <sub>TRACK: ETL · AUTOMATION · REPORTING</sub>
-      <p>Raccolta, trasformazione e validazione automatizzata dei dati con riduzione del lavoro manuale e report affidabili.</p>
-      <code>Python</code> <code>APIs</code> <code>SQL</code><br/><br/>
-      <a href="https://github.com/alessioghelli-lab/NOME-REPO-3"><strong>OPEN DOSSIER →</strong></a>
-    </td>
-    <td width="50%" valign="top">
-      <strong>◆ MODULE 04 · NOME PROGETTO DASHBOARD / APP</strong><br/>
-      <sub>TRACK: DATA STORYTELLING · INTERACTIVE UI</sub>
-      <p>Interfaccia o dashboard interattiva per esplorare metriche chiave, simulare scenari e monitorare risultati.</p>
-      <code>Streamlit</code> <code>Data Viz</code> <code>Python</code><br/><br/>
-      <a href="https://github.com/alessioghelli-lab/NOME-REPO-4"><strong>OPEN DOSSIER →</strong></a>
-    </td>
-  </tr>
-</table>
+| Finding | Value |
+|:--|:--|
+| Correlation between electricity access and infant mortality, 167 countries | **r = −0.82** |
+| The same correlation, controlling for income | **r = −0.58** |
+| People in Chad with access to electricity, 2019 | **8.4%** |
+| Infant deaths per 1,000 live births, Central African Republic | **84.5** |
 
----
+Correlation is not causation: income, water, hygiene and healthcare may affect both. The project states its limits, including the 25 countries left out of the comparison.
 
-### `// CORE CAPABILITIES`
+**Built with:** PostgreSQL · SQL data cleaning · name-mapping JOIN · data storytelling
 
-| Area | Strumenti & Metodi | Output Tipico |
-| :--- | :--- | :--- |
-| **Data Analytics & BI** | SQL, Python (`pandas`, `numpy`), EDA, KPI & Funnel Analysis | Report azionabili, metriche chiare, visualizzazioni pulite |
-| **Machine Learning** | `scikit-learn`, feature engineering, cross-validation, error analysis | Modelli supervisionati/non supervisionati con baseline e metriche |
-| **AI Agents & Workflows** | Prompt/workflow design, automazioni, integrazione dati & API | Agenti e flussi riproducibili orientati a task specifici |
+## Stack
 
----
+| Skill | Details | Status |
+|:--|:--|:--|
+| SQL | PostgreSQL, pgAdmin 4, views, mapping tables | Used in the featured project |
+| Python | Studied in the Master's program | Master's stack |
+| Excel | Advanced Excel, Google Sheets workflows | Master's stack |
+| AI & prompt engineering | AI-assisted workflows | Master's stack |
+| NumPy, data manipulation & visualization | Currently learning | In progress |
 
-### `// DIRECT CHANNEL`
+**What I bring from communication:** visual hierarchy and data storytelling, so the finding is clear before the chart is.
 
-Per collaborazioni, opportunità in **Data Analytics / Data Science / AI** o confronto tecnico:
-* **Web:** [alessioghelli.altervista.org](https://alessioghelli.altervista.org/)
-* **LinkedIn:** [linkedin.com/in/alessioghelli](https://www.linkedin.com/in/alessioghelli/)
+**Languages:** Italian (native) · English (fluent) · Spanish (fluent)
+
+<details>
+<summary><b>Leggi in italiano</b></summary>
+
+<br>
+
+Sono un Junior Data Analyst con un passato nella comunicazione. Uso SQL e Python per lavorare sui dati e trasformarli in risultati facili da capire. Sto completando il Master in Data Science & Analytics di Start2Impact.
+
+**Progetto in evidenza:** [Troppa poca energia, troppe morti infantili](https://github.com/alessioghelli-lab/sustainable-development-project). Un confronto tra paesi in PostgreSQL su elettricità, salute e istruzione. Dove l'elettricità raggiunge meno persone, la mortalità infantile è più alta (r = −0,82 su 167 paesi; −0,58 tenendo conto del reddito). Correlazione non significa causalità.
+
+**Disponibile come Junior Data Analyst:** da remoto, UE, USA, Australia.
+
+</details>
